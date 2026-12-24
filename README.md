@@ -26,10 +26,13 @@ Find useful information in our self-service dxFeed Knowledge Base:
 
 ## Installation
 Adding Gradle Dependency   
-1. add information about the new repository in settings.gradle in the dependencyResolutionManagement section
+1. add information about the new repositories in settings.gradle in the dependencyResolutionManagement section
 ```
 maven {
-    url 'https://dxfeed.jfrog.io/artifactory/maven-open'
+    url 'https://repo.devexperts.com/repository/qd-maven/'
+}
+maven {
+    url 'https://repo.devexperts.com/repository/mdd-maven/'
 }
 ```
 2. add information about the required dependencies to the dependencies section of build.gradle
